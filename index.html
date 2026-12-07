@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101522">
+  <title>Calculadora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="module.css">
+  <script src="calculos.js" defer></script>
+</head>
+<body>
+  <main class="pagina">
+    <section class="calculadora" aria-label="Calculadora">
+      <header class="cabecalho">
+        <span class="marca-icon" aria-hidden="true">&#10033;</span>
+        <div>
+          <p class="sobre-titulo">SUA COMPANHEIRA DE C&#193;LCULOS</p>
+          <h1>Calculadora</h1>
+        </div>
+        <span class="status" aria-label="Pronta para uso"></span>
+      </header>
+
+      <div class="visor" aria-live="polite" aria-atomic="true">
+        <div class="expressao" id="expressao"></div>
+        <output class="resultado" id="visor">0</output>
+      </div>
+
+      <div class="teclas" aria-label="Teclado da calculadora">
+        <button class="tecla tecla-funcao" data-acao="limpar">AC</button>
+        <button class="tecla tecla-funcao" data-acao="sinal" aria-label="Trocar sinal">+/-</button>
+        <button class="tecla tecla-funcao" data-acao="porcentagem">%</button>
+        <button class="tecla tecla-operador" data-operador="/" aria-label="Dividir">&#247;</button>
+
+        <button class="tecla" data-numero="7">7</button>
+        <button class="tecla" data-numero="8">8</button>
+        <button class="tecla" data-numero="9">9</button>
+        <button class="tecla tecla-operador" data-operador="*" aria-label="Multiplicar">&#215;</button>
+
+        <button class="tecla" data-numero="4">4</button>
+        <button class="tecla" data-numero="5">5</button>
+        <button class="tecla" data-numero="6">6</button>
+        <button class="tecla tecla-operador" data-operador="-" aria-label="Subtrair">&#8722;</button>
+
+        <button class="tecla" data-numero="1">1</button>
+        <button class="tecla" data-numero="2">2</button>
+        <button class="tecla" data-numero="3">3</button>
+        <button class="tecla tecla-operador" data-operador="+" aria-label="Somar">+</button>
+
+        <button class="tecla tecla-zero" data-numero="0">0</button>
+        <button class="tecla" data-acao="decimal" aria-label="V&#237;rgula decimal">,</button>
+        <button class="tecla tecla-igual" data-acao="calcular" aria-label="Calcular resultado">=</button>
+      </div>
+      <footer class="rodape">Simples assim <span>&#183;</span> conta certa</footer>
+    </section>
+  </main>
+</body>
+</html>
